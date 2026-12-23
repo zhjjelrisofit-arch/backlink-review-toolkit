@@ -1,0 +1,5 @@
+*.xlsx
+!examples/reviewed.xlsx
+__pycache__/
+*.pyc
+.env*
